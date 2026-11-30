@@ -22,14 +22,13 @@ A dash means the information is not documented yet.
 | PwC Middle East, Corporate Sustainability track, fifth cohort | January to May 2026 | Beneficiary member | Completed | |
 | Bahra Electric: co-op training in a cable plant | April to August 2026 | Co-op trainee, rotating through seven departments | Completed | |
 | Jeddah Opera House: MEP and ELV internship (MBL) | January to March 2026 | I prepared the reference files and compared shop drawings with what was installed on site | Completed | |
-| Automated beverage dispenser | September to October 2025 | – (team project) | Completed | |
-| Drone for an obstacle course | February to March 2025 | Electrical integration, flight-controller setup, and tuning the motors and speed controllers (team project) | Completed | |
-| Line-following robot car | August to September 2023 | – | Completed | |
 | Four earlier Hajj seasons | 2022 to 2025 | From field monitoring to customer service | Completed | |
 | Vice President, Mechatronics Club | Since January 2026 | I coordinate the club's teams, follow their technical projects and support technical events | Ongoing | |
 | Masar Al-Qimma camp, digital fabrication foundation track | 18 to 22 October 2026 | Accepted participant | Completed | |
 | Perceptron and ADALINE classifiers from scratch | Fall 2026 | Solo: I wrote both algorithms step by step in Colab | Completed | [perceptron-adaline-from-scratch](https://github.com/asemshelby-ops/perceptron-adaline-from-scratch) |
-| Miyahthon 3, Saudi Water Authority hackathon | September 2026 | – (team project) | Completed | |
+| Automated beverage dispenser | September to October 2025 | – (team project) | Completed | |
+| Drone for an obstacle course | February to March 2025 | Electrical integration, flight-controller setup, and tuning the motors and speed controllers (team project) | Completed | |
+| Line-following robot car | August to September 2023 | – | Completed | |
 
 ## Other repositories
 
